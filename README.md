@@ -1,6 +1,6 @@
 ## Dataset
 
-This project uses the URL dataset introduced in the ICML-09 paper.
+The full dataset is not included in this repository due to its large size.
 
-Official dataset link:  
+Please download the dataset from the official source:  
 https://www.sysnet.ucsd.edu/projects/url/
